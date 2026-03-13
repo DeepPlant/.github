@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+
+#### I am George Kwa from DeepPlants
+
 <!--
 
 **Here are some ideas to get you started:**
